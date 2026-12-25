@@ -1,2 +1,60 @@
-# video-clip-suprsonic
-Cut frame-accurate H.264 MP4 or MP3/M4A video clips (up to 3 min) from YouTube, TikTok, Instagram Reels, Facebook, X, and 1,000+ sites without FFmpeg or downloading full videos (Node.js CLI, SDK, and Agent Skill).
+# Frame-Accurate Video Clip Cutter for Node.js
+
+`video-clip-suprsonic` cuts exact, frame-accurate clips (up to 3 minutes each) directly from public **YouTube, TikTok, Instagram Reels, Facebook, X (Twitter), Vimeo, and 1,000+ other sites** without installing FFmpeg locally or downloading multi-gigabyte source files.
+
+Zero runtime dependencies (Node 18+ `fetch`). A source video is charged **once per day** across up to **50 clipped segments**, making it ideal for podcast highlight pipelines, AI video agents, ML video datasets, and ad creative clip libraries.
+
+Prefer no-code in the browser? Cut exact MP4 or MP3 clips online at [suprsonic.ai/video-clipper](https://suprsonic.ai/video-clipper?utm_source=video-clip-suprsonic&utm_medium=npm) (live 20-second preview with no account, up to 3-minute clips and multi-clip highlights with a free key).
+
+```bash
+npm install video-clip-suprsonic
+export SUPRSONIC_API_KEY=omk_...
+
+# Cut 0:15 to 0:45 from a YouTube video without downloading the full video
+npx video-clip-suprsonic https://www.youtube.com/watch?v=_eeZQw9PBc0 --start 0:15 --end 0:45 --out ./clips
+```
+
+## API Key (25 Free Credits)
+
+Get a free API key with **25 free credits** on email confirmation (no card, enough for 8 videos or up to 400 clips across 8 videos): [suprsonic.ai/get-api-key](https://suprsonic.ai/get-api-key?utm_source=video-clip-suprsonic&utm_medium=npm).
+
+## Node.js / TypeScript Usage
+
+```js
+import { clipVideo, clipMany } from "video-clip-suprsonic";
+
+// Cut one exact clip (accepts seconds, mm:ss, or hh:mm:ss)
+const clip = await clipVideo("https://www.youtube.com/watch?v=_eeZQw9PBc0", {
+  start: "0:15",
+  end: "0:45",
+  quality: "720",
+  format: "mp4",
+  outputDir: "./clips",
+});
+console.log(clip.savedPath, clip.downloadUrl);
+
+// Extract 3 highlight clips from a single podcast episode (charged once for the video!)
+const highlights = await clipMany(
+  "https://www.youtube.com/watch?v=_eeZQw9PBc0",
+  [
+    { start: "0:05", end: "0:30", name: "hook" },
+    { start: "0:45", end: "1:15", name: "liftoff" },
+    { start: "1:30", end: "2:00", name: "stage-sep" },
+  ],
+  { outputDir: "./highlights", quality: "720" },
+);
+console.log(highlights.map((h) => h.savedPath));
+```
+
+## Pricing
+
+| Action | Credits | Notes |
+|---|---|---|
+| First clip of a video (MP4) | 3 credits | Frame-accurate cut up to 3 minutes |
+| Clips 2 through 50 of the same video (same day) | **0 extra credits** | Source video is cached on Suprsonic |
+| Audio-only clip (MP3 / M4A) | 2 credits | Same daily reuse across up to 50 clips |
+| Private, deleted, or failed request | **0 credits** | Failed calls are never billed |
+
+25 credits are free on signup. Non-expiring one-time credit packs start at **$9 for 500 credits** and **$25 for 2,000 credits**, with no monthly subscription ([see plans and packs](https://suprsonic.ai/plans?utm_source=video-clip-suprsonic&utm_medium=npm)).
+
+Made by [Suprsonic](https://suprsonic.ai/apis/video-download?utm_source=video-clip-suprsonic&utm_medium=npm#parts), MIT licensed.
