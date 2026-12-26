@@ -1,0 +1,12 @@
+{
+  "$schema": "https://context7.com/schema/context7.json",
+  "projectTitle": "video-clip-suprsonic",
+  "description": "Cut exact frame-accurate MP4 or MP3/M4A video clips (up to 3 minutes, up to 50 clips per video) from YouTube, TikTok, Instagram Reels, Facebook, X, and 1,000+ sites without local FFmpeg or downloading the full file.",
+  "folders": [
+    "."
+  ],
+  "excludeFolders": [
+    "node_modules",
+    ".git"
+  ]
+}
