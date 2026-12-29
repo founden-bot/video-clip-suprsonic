@@ -1,6 +1,6 @@
 {
   "name": "video-clip-suprsonic",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "Cut exact frame-accurate video clips (MP4 or MP3/M4A, up to 3 minutes) from YouTube, TikTok, Instagram Reels, Facebook, X, and 1,000+ sites without local FFmpeg or downloading the whole file. Up to 50 clips from one video for one download charge.",
   "license": "MIT",
   "type": "module",

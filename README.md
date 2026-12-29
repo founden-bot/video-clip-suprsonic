@@ -55,7 +55,7 @@ console.log(highlights.map((h) => h.savedPath));
 | Audio-only clip (MP3 / M4A) | 2 credits | Same daily reuse across up to 50 clips |
 | Private, deleted, or failed request | **0 credits** | Failed calls are never billed |
 
-25 credits are free on signup. Non-expiring one-time credit packs start at **$9 for 500 credits** (~166 videos), **$29 for 2,500 credits** (~833 videos), and the **[$290 Pro Annual Pass](https://suprsonic.ai/get-api-key?buy_pack=annual_pro_290&utm_source=video-clip-suprsonic&utm_medium=npm)** (24,000 non-expiring credits, +17% bonus, ~8,000 videos, saving $58 vs 12 months of Pro), with no monthly subscription ([see plans and packs](https://suprsonic.ai/plans?utm_source=video-clip-suprsonic&utm_medium=npm)). Test live without signing up in the [Suprsonic API Playground](https://suprsonic.ai/playground?utm_source=video-clip-suprsonic&utm_medium=npm) or read [Developer Briefs](https://suprsonic.ai/briefs?utm_source=video-clip-suprsonic&utm_medium=npm).
+25 credits are free on signup. One-time credit packs, valid for 12 months, start at **$9 for 500 credits** (~166 videos), **$29 for 2,500 credits** (~833 videos), and the **[$290 Pro Annual Pass](https://suprsonic.ai/get-api-key?buy_pack=annual_pro_290&utm_source=video-clip-suprsonic&utm_medium=npm)** (24,000 credits valid for 12 months, +17% bonus, ~8,000 videos, saving $58 vs 12 months of Pro), with no monthly subscription ([see plans and packs](https://suprsonic.ai/plans?utm_source=video-clip-suprsonic&utm_medium=npm)). Test live without signing up in the [Suprsonic API Playground](https://suprsonic.ai/playground?utm_source=video-clip-suprsonic&utm_medium=npm) or read [Developer Briefs](https://suprsonic.ai/briefs?utm_source=video-clip-suprsonic&utm_medium=npm).
 
 Made by [Suprsonic](https://suprsonic.ai/apis/video-download?utm_source=video-clip-suprsonic&utm_medium=npm#parts), MIT licensed.
 
@@ -74,7 +74,7 @@ docker run --rm \
 - **GHCR:** `ghcr.io/founden-bot/video-clip-suprsonic:latest`
 - **Web clipper tool:** [suprsonic.ai/video-clipper](https://suprsonic.ai/video-clipper?utm_source=dockerhub&utm_medium=video_clip)
 - **Free API key (25 credits, no card):** [suprsonic.ai/get-api-key](https://suprsonic.ai/get-api-key?utm_source=dockerhub&utm_medium=video_clip)
-- **Pro Annual Pass ($290 for 24,000 non-expiring credits):** [suprsonic.ai/get-api-key?buy_pack=annual_pro_290](https://suprsonic.ai/get-api-key?buy_pack=annual_pro_290&utm_source=dockerhub&utm_medium=video_clip)
+- **Pro Annual Pass ($290 for 24,000 credits valid for 12 months):** [suprsonic.ai/get-api-key?buy_pack=annual_pro_290](https://suprsonic.ai/get-api-key?buy_pack=annual_pro_290&utm_source=dockerhub&utm_medium=video_clip)
 
 ## 1-Click Login, Official MCP OCI Containers & Self-Serve Pricing
 
