@@ -1,0 +1,30 @@
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[project]
+name = "video-clip-suprsonic"
+version = "0.1.0"
+description = "Frame-accurate YouTube, TikTok, Instagram, Facebook & X video clip cutter API client and CLI for Python (no FFmpeg, up to 50 clips per video for 3 credits)."
+readme = "README.md"
+license = "MIT"
+license-files = ["LICENSE"]
+requires-python = ">=3.9"
+authors = [{ name = "Suprsonic", email = "support@suprsonic.ai" }]
+keywords = ["video-clip", "youtube-clip", "tiktok-clip", "instagram-reels", "ffmpeg-alternative", "video-trimmer", "video-download-api", "suprsonic", "s3", "r2"]
+classifiers = [
+    "Environment :: Console",
+    "Intended Audience :: Developers",
+    "Topic :: Multimedia :: Video",
+    "Programming Language :: Python :: 3",
+]
+dependencies = []
+
+[project.scripts]
+video-clip-suprsonic = "video_clip_suprsonic.cli:main"
+
+[project.urls]
+Homepage = "https://suprsonic.ai/video-clipper?utm_source=video-clip-suprsonic&utm_medium=pypi"
+Documentation = "https://suprsonic.ai/apis/video-download?utm_source=video-clip-suprsonic&utm_medium=pypi"
+Pricing = "https://suprsonic.ai/plans?utm_source=video-clip-suprsonic&utm_medium=pypi"
+Source = "https://github.com/founden-bot/video-clip-suprsonic"
